@@ -1,0 +1,73 @@
+/* Body background and font */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Card styling */
+.register-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  border: none;
+  max-width: 600px; /* Wider container */
+  width: 90%;
+  animation: fadeIn 1s ease forwards; /* fade-in animation */
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+/* Floating labels input focus */
+.form-control:focus {
+  border-color: #00c6ff;
+  box-shadow: 0 0 10px rgba(0, 198, 255, 0.5);
+}
+
+/* Button gradient + hover animation */
+.btn-primary {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  border: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #0072ff, #00c6ff);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Card fade-in animation */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .register-card {
+    padding: 3rem 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    width: 95%;
+    padding: 2.5rem 1.5rem;
+  }
+}
+
+/* Text & link styling */
+h2 {
+  color: #fff;
+  font-weight: 700;
+}
+
+a {
+  color: #00c6ff;
+}
+
+a:hover {
+  color: #0072ff;
+}
